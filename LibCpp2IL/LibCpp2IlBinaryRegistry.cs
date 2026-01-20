@@ -66,6 +66,7 @@ public static class LibCpp2IlBinaryRegistry
         LibCpp2IlMain.Binary = binary;
 
         var (codereg, metareg) = binary.FindCodeAndMetadataReg(metadata.methodDefs.Count(x => x.methodIndex >= 0), metadata.typeDefs.Length);
+        codereg = 0x7ffa01413020
 
         LibLogger.InfoNewline($"Got Binary codereg: 0x{codereg:X}, metareg: 0x{metareg:X} in {(DateTime.Now - start).TotalMilliseconds:F0}ms.");
         LibLogger.InfoNewline("Initializing Binary...");
